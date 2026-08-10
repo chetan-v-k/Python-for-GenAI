@@ -1,0 +1,8 @@
+Hi I am Chetan.
+CSE Undergrad.
+My USN is 1DA22CS032.
+I am learning Python File Operation.
+Python is a great programming language.
+First line
+Second line
+Third line
